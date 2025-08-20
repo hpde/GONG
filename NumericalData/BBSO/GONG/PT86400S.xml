@@ -52,7 +52,7 @@
          <TimeSpan>
             <StartDate>2001-03-14T00:00:00</StartDate>
             <RelativeStopDate>-P3M</RelativeStopDate>
-            <Note>Data are several months behind current.</Note>
+            <Note>Data are several months behind current. </Note>
          </TimeSpan>
          <Cadence>PT86400S</Cadence>
       </TemporalDescription>
